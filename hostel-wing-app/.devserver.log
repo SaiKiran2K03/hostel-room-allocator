@@ -1,0 +1,1361 @@
+nohup: ignoring input
+
+> hostel-wing-app@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.0.1.59:3000
+- Environments: .env.local
+
+✓ Starting...
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+✓ Ready in 1056ms
+[middleware] no session cookie for path: /
+ GET /login 200 in 2.6s (compile: 2.4s, proxy.ts: 3ms, render: 175ms)
+[api/auth/login] login attempt for roll_no: 2025H1030049H
+[api/auth/login] checking if student exists: 2025H1030049H
+[db-helpers] getStudent result for 2025H1030049H : {
+  roll_no: '2025H1030049H',
+  name: 'SAI KIRAN PULLELA',
+  room_no: 'G 312',
+  floor: 'U'
+}
+[api/auth/login] student found: 2025H1030049H
+[api/auth/login] incoming cookies: <none>
+[api/auth/login] set session cookie; token: eyJhbGciOiJIUzI1...
+ POST /api/auth/login 200 in 781ms (compile: 191ms, proxy.ts: 9ms, render: 581ms)
+[middleware] session cookie present for path: /dashboard
+ GET /dashboard 200 in 213ms (compile: 150ms, proxy.ts: 5ms, render: 59ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDQ5SCIsImlhdCI6MTc2NzQxNjI5MywiZXhwIjoxNzY4MDIxMDkzfQ.OJPP_EXSxwo2IQx1KTo_03IMUrXd0CZoN7mbn6nPiJQ
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030049H
+[db-helpers] getStudent result for 2025H1030049H : {
+  roll_no: '2025H1030049H',
+  name: 'SAI KIRAN PULLELA',
+  room_no: 'G 312',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030049H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030049H',
+  name: 'SAI KIRAN PULLELA',
+  email: undefined
+}
+ GET /api/auth/me 200 in 105ms (compile: 41ms, proxy.ts: 3ms, render: 60ms)
+[middleware] session cookie present for path: /api/students/2025H1030049H
+[api/students] fetching student: 2025H1030049H requested by: 2025H1030049H
+[db-helpers] getStudent result for 2025H1030049H : {
+  roll_no: '2025H1030049H',
+  name: 'SAI KIRAN PULLELA',
+  room_no: 'G 312',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030049H', room_no: 'G 312', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030049H',
+  name: 'SAI KIRAN PULLELA',
+  email: null,
+  current_room: 'G 312',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030049H 200 in 702ms (compile: 654ms, proxy.ts: 4ms, render: 44ms)
+[middleware] session cookie present for path: /wings
+ GET /wings 200 in 117ms (compile: 93ms, proxy.ts: 4ms, render: 20ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDQ5SCIsImlhdCI6MTc2NzQxNjI5MywiZXhwIjoxNzY4MDIxMDkzfQ.OJPP_EXSxwo2IQx1KTo_03IMUrXd0CZoN7mbn6nPiJQ
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030049H
+[db-helpers] getStudent result for 2025H1030049H : {
+  roll_no: '2025H1030049H',
+  name: 'SAI KIRAN PULLELA',
+  room_no: 'G 312',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030049H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030049H',
+  name: 'SAI KIRAN PULLELA',
+  email: undefined
+}
+ GET /api/auth/me 200 in 52ms (compile: 6ms, proxy.ts: 4ms, render: 42ms)
+[middleware] session cookie present for path: /api/wings
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDQ5SCIsImlhdCI6MTc2NzQxNjI5MywiZXhwIjoxNzY4MDIxMDkzfQ.OJPP_EXSxwo2IQx1KTo_03IMUrXd0CZoN7mbn6nPiJQ
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030049H
+[api/wings] GET - fetching wings for roll_no: 2025H1030049H
+[db-helpers] getWingsByStudent - roll_no: 2025H1030049H
+[db-helpers] getStudent result for 2025H1030049H : {
+  roll_no: '2025H1030049H',
+  name: 'SAI KIRAN PULLELA',
+  room_no: 'G 312',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030049H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030049H',
+  name: 'SAI KIRAN PULLELA',
+  email: undefined
+}
+ GET /api/auth/me 200 in 65ms (compile: 9ms, proxy.ts: 5ms, render: 51ms)
+[db-helpers] getWingsByStudent found wingIds: [ 'aa107b3f-094c-44c0-88d4-79bcce358f7e' ]
+[db-helpers] getWingsByStudent result: [
+  {
+    id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+    wing_name: 'PSS',
+    preferred_floor: 'B',
+    created_by: '2025H1030043H',
+    status: 'OPEN',
+    created_at: '2026-01-03T04:47:36.110662+00:00',
+    wing_code: 1234
+  }
+]
+[api/wings] GET - raw wings data: [
+  {
+    id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+    wing_name: 'PSS',
+    preferred_floor: 'B',
+    created_by: '2025H1030043H',
+    status: 'OPEN',
+    created_at: '2026-01-03T04:47:36.110662+00:00',
+    wing_code: 1234
+  }
+]
+[api/wings] GET - mapped wings: [
+  {
+    id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+    name: 'PSS',
+    creator_roll_no: '2025H1030043H',
+    preferred_floor: 'B',
+    wing_code: 1234,
+    status: 'OPEN'
+  }
+]
+ GET /api/wings 200 in 399ms (compile: 41ms, proxy.ts: 5ms, render: 354ms)
+[middleware] session cookie present for path: /api/wings
+[api/wings] GET - fetching wings for roll_no: 2025H1030049H
+[db-helpers] getWingsByStudent - roll_no: 2025H1030049H
+[db-helpers] getWingsByStudent found wingIds: [ 'aa107b3f-094c-44c0-88d4-79bcce358f7e' ]
+[db-helpers] getWingsByStudent result: [
+  {
+    id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+    wing_name: 'PSS',
+    preferred_floor: 'B',
+    created_by: '2025H1030043H',
+    status: 'OPEN',
+    created_at: '2026-01-03T04:47:36.110662+00:00',
+    wing_code: 1234
+  }
+]
+[api/wings] GET - raw wings data: [
+  {
+    id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+    wing_name: 'PSS',
+    preferred_floor: 'B',
+    created_by: '2025H1030043H',
+    status: 'OPEN',
+    created_at: '2026-01-03T04:47:36.110662+00:00',
+    wing_code: 1234
+  }
+]
+[api/wings] GET - mapped wings: [
+  {
+    id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+    name: 'PSS',
+    creator_roll_no: '2025H1030043H',
+    preferred_floor: 'B',
+    wing_code: 1234,
+    status: 'OPEN'
+  }
+]
+ GET /api/wings 200 in 92ms (compile: 3ms, proxy.ts: 4ms, render: 85ms)
+[middleware] session cookie present for path: /dashboard
+ GET /dashboard 200 in 30ms (compile: 5ms, proxy.ts: 4ms, render: 21ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDQ5SCIsImlhdCI6MTc2NzQxNjI5MywiZXhwIjoxNzY4MDIxMDkzfQ.OJPP_EXSxwo2IQx1KTo_03IMUrXd0CZoN7mbn6nPiJQ
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030049H
+[db-helpers] getStudent result for 2025H1030049H : {
+  roll_no: '2025H1030049H',
+  name: 'SAI KIRAN PULLELA',
+  room_no: 'G 312',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030049H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030049H',
+  name: 'SAI KIRAN PULLELA',
+  email: undefined
+}
+ GET /api/auth/me 200 in 71ms (compile: 2ms, proxy.ts: 5ms, render: 63ms)
+[middleware] session cookie present for path: /api/students/2025H1030049H
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDQ5SCIsImlhdCI6MTc2NzQxNjI5MywiZXhwIjoxNzY4MDIxMDkzfQ.OJPP_EXSxwo2IQx1KTo_03IMUrXd0CZoN7mbn6nPiJQ
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030049H
+[api/students] fetching student: 2025H1030049H requested by: 2025H1030049H
+[db-helpers] getStudent result for 2025H1030049H : {
+  roll_no: '2025H1030049H',
+  name: 'SAI KIRAN PULLELA',
+  room_no: 'G 312',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030049H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030049H',
+  name: 'SAI KIRAN PULLELA',
+  email: undefined
+}
+ GET /api/auth/me 200 in 61ms (compile: 5ms, proxy.ts: 7ms, render: 49ms)
+[db-helpers] getStudent result for 2025H1030049H : {
+  roll_no: '2025H1030049H',
+  name: 'SAI KIRAN PULLELA',
+  room_no: 'G 312',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030049H', room_no: 'G 312', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030049H',
+  name: 'SAI KIRAN PULLELA',
+  email: null,
+  current_room: 'G 312',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030049H 200 in 117ms (compile: 32ms, proxy.ts: 10ms, render: 75ms)
+[middleware] session cookie present for path: /api/students/2025H1030049H
+[api/students] fetching student: 2025H1030049H requested by: 2025H1030049H
+[db-helpers] getStudent result for 2025H1030049H : {
+  roll_no: '2025H1030049H',
+  name: 'SAI KIRAN PULLELA',
+  room_no: 'G 312',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030049H', room_no: 'G 312', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030049H',
+  name: 'SAI KIRAN PULLELA',
+  email: null,
+  current_room: 'G 312',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030049H 200 in 62ms (compile: 11ms, proxy.ts: 5ms, render: 47ms)
+ POST /api/auth/logout 200 in 34ms (compile: 27ms, proxy.ts: 3ms, render: 4ms)
+ GET /login 200 in 54ms (compile: 3ms, proxy.ts: 3ms, render: 49ms)
+[api/auth/login] login attempt for roll_no: 2025H1030053H
+[api/auth/login] checking if student exists: 2025H1030053H
+[db-helpers] getStudent result for 2025H1030053H : {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  room_no: 'G 345',
+  floor: 'U'
+}
+[api/auth/login] student found: 2025H1030053H
+[api/auth/login] incoming cookies: <none>
+[api/auth/login] set session cookie; token: eyJhbGciOiJIUzI1...
+ POST /api/auth/login 200 in 280ms (compile: 4ms, proxy.ts: 4ms, render: 272ms)
+[middleware] session cookie present for path: /dashboard
+ GET /dashboard 200 in 51ms (compile: 4ms, proxy.ts: 3ms, render: 44ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDUzSCIsImlhdCI6MTc2NzQxNjMxOCwiZXhwIjoxNzY4MDIxMTE4fQ.Eq67CDxTxHZLYjGLjvNLNTqKF5dgqLkcn6Mn0wkMTMg
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030053H
+[db-helpers] getStudent result for 2025H1030053H : {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  room_no: 'G 345',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030053H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  email: undefined
+}
+ GET /api/auth/me 200 in 41ms (compile: 3ms, proxy.ts: 3ms, render: 35ms)
+[middleware] session cookie present for path: /api/students/2025H1030053H
+[api/students] fetching student: 2025H1030053H requested by: 2025H1030053H
+[db-helpers] getStudent result for 2025H1030053H : {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  room_no: 'G 345',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030053H', room_no: 'G 345', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  email: null,
+  current_room: 'G 345',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030053H 200 in 104ms (compile: 29ms, proxy.ts: 6ms, render: 70ms)
+[middleware] session cookie present for path: /preferences
+ GET /preferences 200 in 133ms (compile: 58ms, proxy.ts: 3ms, render: 72ms)
+[middleware] session cookie present for path: /api/preferences
+[api/preferences] GET - fetching preference for roll_no: 2025H1030053H
+[api/preferences] GET - preference data: null
+[api/preferences] GET - returning: null
+ GET /api/preferences 200 in 300ms (compile: 37ms, proxy.ts: 5ms, render: 258ms)
+[middleware] session cookie present for path: /api/preferences
+[api/preferences] GET - fetching preference for roll_no: 2025H1030053H
+[api/preferences] GET - preference data: null
+[api/preferences] GET - returning: null
+ GET /api/preferences 200 in 63ms (compile: 2ms, proxy.ts: 3ms, render: 58ms)
+[middleware] session cookie present for path: /api/preferences
+[api/preferences] POST - creating preference for roll_no: 2025H1030053H
+[api/preferences] POST - preferred_floor: U
+[api/preferences] POST - checking if preference exists
+[api/preferences] POST - creating new preference
+[api/preferences] POST - preference created: {
+  id: 'bce7e0e6-5381-4116-a1da-ede9b237a246',
+  roll_no: '2025H1030053H',
+  preferred_floor: 'U',
+  created_at: '2026-01-03T04:58:49.712391',
+  updated_at: '2026-01-03T04:58:49.712391'
+}
+ POST /api/preferences 201 in 116ms (compile: 3ms, proxy.ts: 6ms, render: 107ms)
+[middleware] session cookie present for path: /dashboard
+ GET /dashboard 200 in 26ms (compile: 3ms, proxy.ts: 6ms, render: 17ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDUzSCIsImlhdCI6MTc2NzQxNjMxOCwiZXhwIjoxNzY4MDIxMTE4fQ.Eq67CDxTxHZLYjGLjvNLNTqKF5dgqLkcn6Mn0wkMTMg
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030053H
+[db-helpers] getStudent result for 2025H1030053H : {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  room_no: 'G 345',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030053H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  email: undefined
+}
+ GET /api/auth/me 200 in 63ms (compile: 3ms, proxy.ts: 3ms, render: 56ms)
+[middleware] session cookie present for path: /api/students/2025H1030053H
+[api/students] fetching student: 2025H1030053H requested by: 2025H1030053H
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDUzSCIsImlhdCI6MTc2NzQxNjMxOCwiZXhwIjoxNzY4MDIxMTE4fQ.Eq67CDxTxHZLYjGLjvNLNTqKF5dgqLkcn6Mn0wkMTMg
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030053H
+[db-helpers] getStudent result for 2025H1030053H : {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  room_no: 'G 345',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030053H', room_no: 'G 345', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  email: null,
+  current_room: 'G 345',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030053H 200 in 376ms (compile: 41ms, proxy.ts: 8ms, render: 326ms)
+[db-helpers] getStudent result for 2025H1030053H : {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  room_no: 'G 345',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030053H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  email: undefined
+}
+ GET /api/auth/me 200 in 344ms (compile: 12ms, proxy.ts: 19ms, render: 313ms)
+[middleware] session cookie present for path: /api/students/2025H1030053H
+[api/students] fetching student: 2025H1030053H requested by: 2025H1030053H
+[db-helpers] getStudent result for 2025H1030053H : {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  room_no: 'G 345',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030053H', room_no: 'G 345', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  email: null,
+  current_room: 'G 345',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030053H 200 in 45ms (compile: 7ms, proxy.ts: 3ms, render: 35ms)
+[middleware] session cookie present for path: /wings
+ GET /wings 200 in 58ms (compile: 3ms, proxy.ts: 3ms, render: 53ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDUzSCIsImlhdCI6MTc2NzQxNjMxOCwiZXhwIjoxNzY4MDIxMTE4fQ.Eq67CDxTxHZLYjGLjvNLNTqKF5dgqLkcn6Mn0wkMTMg
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030053H
+[db-helpers] getStudent result for 2025H1030053H : {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  room_no: 'G 345',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030053H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  email: undefined
+}
+ GET /api/auth/me 200 in 49ms (compile: 4ms, proxy.ts: 5ms, render: 40ms)
+[middleware] session cookie present for path: /api/wings
+[api/wings] GET - fetching wings for roll_no: 2025H1030053H
+[db-helpers] getWingsByStudent - roll_no: 2025H1030053H
+[db-helpers] getWingsByStudent found wingIds: []
+[api/wings] GET - raw wings data: []
+[api/wings] GET - mapped wings: []
+ GET /api/wings 200 in 57ms (compile: 13ms, proxy.ts: 4ms, render: 39ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDUzSCIsImlhdCI6MTc2NzQxNjMxOCwiZXhwIjoxNzY4MDIxMTE4fQ.Eq67CDxTxHZLYjGLjvNLNTqKF5dgqLkcn6Mn0wkMTMg
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030053H
+[db-helpers] getStudent result for 2025H1030053H : {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  room_no: 'G 345',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030053H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  email: undefined
+}
+ GET /api/auth/me 200 in 62ms (compile: 12ms, proxy.ts: 8ms, render: 42ms)
+[middleware] session cookie present for path: /api/wings
+[api/wings] GET - fetching wings for roll_no: 2025H1030053H
+[db-helpers] getWingsByStudent - roll_no: 2025H1030053H
+[db-helpers] getWingsByStudent found wingIds: []
+[api/wings] GET - raw wings data: []
+[api/wings] GET - mapped wings: []
+ GET /api/wings 200 in 53ms (compile: 5ms, proxy.ts: 3ms, render: 45ms)
+[middleware] session cookie present for path: /api/wings/join
+ POST /api/wings/join 400 in 189ms (compile: 36ms, proxy.ts: 4ms, render: 149ms)
+[middleware] session cookie present for path: /dashboard
+ GET /dashboard 200 in 23ms (compile: 4ms, proxy.ts: 3ms, render: 16ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDUzSCIsImlhdCI6MTc2NzQxNjMxOCwiZXhwIjoxNzY4MDIxMTE4fQ.Eq67CDxTxHZLYjGLjvNLNTqKF5dgqLkcn6Mn0wkMTMg
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030053H
+[db-helpers] getStudent result for 2025H1030053H : {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  room_no: 'G 345',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030053H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  email: undefined
+}
+ GET /api/auth/me 200 in 89ms (compile: 3ms, proxy.ts: 3ms, render: 84ms)
+[middleware] session cookie present for path: /api/students/2025H1030053H
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDUzSCIsImlhdCI6MTc2NzQxNjMxOCwiZXhwIjoxNzY4MDIxMTE4fQ.Eq67CDxTxHZLYjGLjvNLNTqKF5dgqLkcn6Mn0wkMTMg
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030053H
+[api/students] fetching student: 2025H1030053H requested by: 2025H1030053H
+[db-helpers] getStudent result for 2025H1030053H : {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  room_no: 'G 345',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030053H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  email: undefined
+}
+ GET /api/auth/me 200 in 57ms (compile: 5ms, proxy.ts: 4ms, render: 48ms)
+[db-helpers] getStudent result for 2025H1030053H : {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  room_no: 'G 345',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030053H', room_no: 'G 345', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  email: null,
+  current_room: 'G 345',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030053H 200 in 99ms (compile: 32ms, proxy.ts: 3ms, render: 64ms)
+[middleware] session cookie present for path: /api/students/2025H1030053H
+[api/students] fetching student: 2025H1030053H requested by: 2025H1030053H
+[db-helpers] getStudent result for 2025H1030053H : {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  room_no: 'G 345',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030053H', room_no: 'G 345', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  email: null,
+  current_room: 'G 345',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030053H 200 in 68ms (compile: 12ms, proxy.ts: 4ms, render: 52ms)
+[middleware] session cookie present for path: /preferences
+ GET /preferences 200 in 27ms (compile: 6ms, proxy.ts: 3ms, render: 18ms)
+[middleware] session cookie present for path: /api/preferences
+[api/preferences] GET - fetching preference for roll_no: 2025H1030053H
+[api/preferences] GET - preference data: {
+  id: 'bce7e0e6-5381-4116-a1da-ede9b237a246',
+  roll_no: '2025H1030053H',
+  preferred_floor: 'U',
+  created_at: '2026-01-03T04:58:49.712391',
+  updated_at: '2026-01-03T04:58:49.712391'
+}
+[api/preferences] GET - returning: { preferred_floor: 'U' }
+ GET /api/preferences 200 in 78ms (compile: 4ms, proxy.ts: 4ms, render: 70ms)
+[middleware] session cookie present for path: /api/preferences
+[api/preferences] GET - fetching preference for roll_no: 2025H1030053H
+[api/preferences] GET - preference data: {
+  id: 'bce7e0e6-5381-4116-a1da-ede9b237a246',
+  roll_no: '2025H1030053H',
+  preferred_floor: 'U',
+  created_at: '2026-01-03T04:58:49.712391',
+  updated_at: '2026-01-03T04:58:49.712391'
+}
+[api/preferences] GET - returning: { preferred_floor: 'U' }
+ GET /api/preferences 200 in 43ms (compile: 2ms, proxy.ts: 3ms, render: 38ms)
+[middleware] session cookie present for path: /dashboard
+ GET /dashboard 200 in 33ms (compile: 4ms, proxy.ts: 4ms, render: 25ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDUzSCIsImlhdCI6MTc2NzQxNjMxOCwiZXhwIjoxNzY4MDIxMTE4fQ.Eq67CDxTxHZLYjGLjvNLNTqKF5dgqLkcn6Mn0wkMTMg
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030053H
+[db-helpers] getStudent result for 2025H1030053H : {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  room_no: 'G 345',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030053H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  email: undefined
+}
+ GET /api/auth/me 200 in 76ms (compile: 3ms, proxy.ts: 3ms, render: 71ms)
+[middleware] session cookie present for path: /api/students/2025H1030053H
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDUzSCIsImlhdCI6MTc2NzQxNjMxOCwiZXhwIjoxNzY4MDIxMTE4fQ.Eq67CDxTxHZLYjGLjvNLNTqKF5dgqLkcn6Mn0wkMTMg
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030053H
+[api/students] fetching student: 2025H1030053H requested by: 2025H1030053H
+[db-helpers] getStudent result for 2025H1030053H : {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  room_no: 'G 345',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030053H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  email: undefined
+}
+ GET /api/auth/me 200 in 64ms (compile: 6ms, proxy.ts: 4ms, render: 54ms)
+[db-helpers] getStudent result for 2025H1030053H : {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  room_no: 'G 345',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030053H', room_no: 'G 345', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  email: null,
+  current_room: 'G 345',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030053H 200 in 134ms (compile: 39ms, proxy.ts: 4ms, render: 91ms)
+[middleware] session cookie present for path: /api/students/2025H1030053H
+[api/students] fetching student: 2025H1030053H requested by: 2025H1030053H
+[db-helpers] getStudent result for 2025H1030053H : {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  room_no: 'G 345',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030053H', room_no: 'G 345', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030053H',
+  name: 'KATARIA HARSH DHIRENKUMAR',
+  email: null,
+  current_room: 'G 345',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030053H 200 in 50ms (compile: 6ms, proxy.ts: 4ms, render: 41ms)
+ POST /api/auth/logout 200 in 10ms (compile: 3ms, proxy.ts: 3ms, render: 4ms)
+ GET /login 200 in 26ms (compile: 3ms, proxy.ts: 2ms, render: 20ms)
+[api/auth/login] login attempt for roll_no: 2025H1030043H
+[api/auth/login] checking if student exists: 2025H1030043H
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/auth/login] student found: 2025H1030043H
+[api/auth/login] incoming cookies: <none>
+[api/auth/login] set session cookie; token: eyJhbGciOiJIUzI1...
+ POST /api/auth/login 200 in 453ms (compile: 3ms, proxy.ts: 3ms, render: 447ms)
+[middleware] session cookie present for path: /dashboard
+ GET /dashboard 200 in 48ms (compile: 6ms, proxy.ts: 3ms, render: 40ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDQzSCIsImlhdCI6MTc2NzQxNjM4NSwiZXhwIjoxNzY4MDIxMTg1fQ.J56hiGdVEYke24202j06Zyt5FUltXrdGqlgWa_czAZk
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030043H
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030043H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: undefined
+}
+ GET /api/auth/me 200 in 37ms (compile: 2ms, proxy.ts: 3ms, render: 32ms)
+[middleware] session cookie present for path: /api/students/2025H1030043H
+[api/students] fetching student: 2025H1030043H requested by: 2025H1030043H
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030043H', room_no: 'G 343', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: null,
+  current_room: 'G 343',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030043H 200 in 72ms (compile: 27ms, proxy.ts: 5ms, render: 40ms)
+[middleware] session cookie present for path: /wings
+ GET /wings 200 in 26ms (compile: 3ms, proxy.ts: 3ms, render: 20ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDQzSCIsImlhdCI6MTc2NzQxNjM4NSwiZXhwIjoxNzY4MDIxMTg1fQ.J56hiGdVEYke24202j06Zyt5FUltXrdGqlgWa_czAZk
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030043H
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030043H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: undefined
+}
+ GET /api/auth/me 200 in 52ms (compile: 4ms, proxy.ts: 4ms, render: 44ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDQzSCIsImlhdCI6MTc2NzQxNjM4NSwiZXhwIjoxNzY4MDIxMTg1fQ.J56hiGdVEYke24202j06Zyt5FUltXrdGqlgWa_czAZk
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030043H
+[middleware] session cookie present for path: /api/wings
+[api/wings] GET - fetching wings for roll_no: 2025H1030043H
+[db-helpers] getWingsByStudent - roll_no: 2025H1030043H
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030043H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: undefined
+}
+ GET /api/auth/me 200 in 52ms (compile: 4ms, proxy.ts: 6ms, render: 42ms)
+[db-helpers] getWingsByStudent found wingIds: [ 'aa107b3f-094c-44c0-88d4-79bcce358f7e' ]
+[db-helpers] getWingsByStudent result: [
+  {
+    id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+    wing_name: 'PSS',
+    preferred_floor: 'B',
+    created_by: '2025H1030043H',
+    status: 'OPEN',
+    created_at: '2026-01-03T04:47:36.110662+00:00',
+    wing_code: 1234
+  }
+]
+[api/wings] GET - raw wings data: [
+  {
+    id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+    wing_name: 'PSS',
+    preferred_floor: 'B',
+    created_by: '2025H1030043H',
+    status: 'OPEN',
+    created_at: '2026-01-03T04:47:36.110662+00:00',
+    wing_code: 1234
+  }
+]
+[api/wings] GET - mapped wings: [
+  {
+    id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+    name: 'PSS',
+    creator_roll_no: '2025H1030043H',
+    preferred_floor: 'B',
+    wing_code: 1234,
+    status: 'OPEN'
+  }
+]
+ GET /api/wings 200 in 105ms (compile: 3ms, proxy.ts: 8ms, render: 94ms)
+[middleware] session cookie present for path: /api/wings
+[api/wings] GET - fetching wings for roll_no: 2025H1030043H
+[db-helpers] getWingsByStudent - roll_no: 2025H1030043H
+[db-helpers] getWingsByStudent found wingIds: [ 'aa107b3f-094c-44c0-88d4-79bcce358f7e' ]
+[db-helpers] getWingsByStudent result: [
+  {
+    id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+    wing_name: 'PSS',
+    preferred_floor: 'B',
+    created_by: '2025H1030043H',
+    status: 'OPEN',
+    created_at: '2026-01-03T04:47:36.110662+00:00',
+    wing_code: 1234
+  }
+]
+[api/wings] GET - raw wings data: [
+  {
+    id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+    wing_name: 'PSS',
+    preferred_floor: 'B',
+    created_by: '2025H1030043H',
+    status: 'OPEN',
+    created_at: '2026-01-03T04:47:36.110662+00:00',
+    wing_code: 1234
+  }
+]
+[api/wings] GET - mapped wings: [
+  {
+    id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+    name: 'PSS',
+    creator_roll_no: '2025H1030043H',
+    preferred_floor: 'B',
+    wing_code: 1234,
+    status: 'OPEN'
+  }
+]
+ GET /api/wings 200 in 72ms (compile: 2ms, proxy.ts: 3ms, render: 67ms)
+[middleware] session cookie present for path: /api/wings/aa107b3f-094c-44c0-88d4-79bcce358f7e/status
+[db-helpers] getWing - id: aa107b3f-094c-44c0-88d4-79bcce358f7e
+[db-helpers] getWing result: {
+  id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+  wing_name: 'PSS',
+  preferred_floor: 'B',
+  created_by: '2025H1030043H',
+  status: 'OPEN',
+  created_at: '2026-01-03T04:47:36.110662+00:00',
+  wing_code: 1234
+}
+ PATCH /api/wings/aa107b3f-094c-44c0-88d4-79bcce358f7e/status 200 in 1053ms (compile: 954ms, proxy.ts: 4ms, render: 95ms)
+[middleware] session cookie present for path: /api/wings/aa107b3f-094c-44c0-88d4-79bcce358f7e/status
+[db-helpers] getWing - id: aa107b3f-094c-44c0-88d4-79bcce358f7e
+[db-helpers] getWing result: {
+  id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+  wing_name: 'PSS',
+  preferred_floor: 'B',
+  created_by: '2025H1030043H',
+  status: 'LOCKED',
+  created_at: '2026-01-03T04:47:36.110662+00:00',
+  wing_code: 1234
+}
+ PATCH /api/wings/aa107b3f-094c-44c0-88d4-79bcce358f7e/status 200 in 160ms (compile: 41ms, proxy.ts: 4ms, render: 115ms)
+[middleware] session cookie present for path: /api/wings/aa107b3f-094c-44c0-88d4-79bcce358f7e/status
+[db-helpers] getWing - id: aa107b3f-094c-44c0-88d4-79bcce358f7e
+[db-helpers] getWing result: {
+  id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+  wing_name: 'PSS',
+  preferred_floor: 'B',
+  created_by: '2025H1030043H',
+  status: 'OPEN',
+  created_at: '2026-01-03T04:47:36.110662+00:00',
+  wing_code: 1234
+}
+ PATCH /api/wings/aa107b3f-094c-44c0-88d4-79bcce358f7e/status 200 in 138ms (compile: 28ms, proxy.ts: 4ms, render: 107ms)
+[middleware] session cookie present for path: /dashboard
+ GET /dashboard 200 in 34ms (compile: 4ms, proxy.ts: 5ms, render: 25ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDQzSCIsImlhdCI6MTc2NzQxNjM4NSwiZXhwIjoxNzY4MDIxMTg1fQ.J56hiGdVEYke24202j06Zyt5FUltXrdGqlgWa_czAZk
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030043H
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030043H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: undefined
+}
+ GET /api/auth/me 200 in 44ms (compile: 5ms, proxy.ts: 4ms, render: 35ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDQzSCIsImlhdCI6MTc2NzQxNjM4NSwiZXhwIjoxNzY4MDIxMTg1fQ.J56hiGdVEYke24202j06Zyt5FUltXrdGqlgWa_czAZk
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030043H
+[middleware] session cookie present for path: /api/students/2025H1030043H
+[api/students] fetching student: 2025H1030043H requested by: 2025H1030043H
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030043H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: undefined
+}
+ GET /api/auth/me 200 in 127ms (compile: 5ms, proxy.ts: 4ms, render: 119ms)
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030043H', room_no: 'G 343', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: null,
+  current_room: 'G 343',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030043H 200 in 709ms (compile: 53ms, proxy.ts: 3ms, render: 653ms)
+[middleware] session cookie present for path: /api/students/2025H1030043H
+[api/students] fetching student: 2025H1030043H requested by: 2025H1030043H
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030043H', room_no: 'G 343', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: null,
+  current_room: 'G 343',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030043H 200 in 88ms (compile: 32ms, proxy.ts: 3ms, render: 53ms)
+ POST /api/auth/logout 200 in 9ms (compile: 2ms, proxy.ts: 3ms, render: 4ms)
+ GET /login 200 in 30ms (compile: 4ms, proxy.ts: 5ms, render: 21ms)
+[api/auth/login] login attempt for roll_no: 2025H1030051H
+[api/auth/login] checking if student exists: 2025H1030051H
+[db-helpers] getStudent returned null for 2025H1030051H
+[api/auth/login] student not found: 2025H1030051H
+ POST /api/auth/login 401 in 246ms (compile: 3ms, proxy.ts: 3ms, render: 240ms)
+[api/auth/login] login attempt for roll_no: 2025H1030052H
+[api/auth/login] checking if student exists: 2025H1030052H
+[db-helpers] getStudent returned null for 2025H1030052H
+[api/auth/login] student not found: 2025H1030052H
+ POST /api/auth/login 401 in 49ms (compile: 3ms, proxy.ts: 4ms, render: 43ms)
+[api/auth/login] login attempt for roll_no: 2025H1030054H
+[api/auth/login] checking if student exists: 2025H1030054H
+[db-helpers] getStudent result for 2025H1030054H : {
+  roll_no: '2025H1030054H',
+  name: 'ABDULLAH ABDULVAHID HASMANI',
+  room_no: 'G 302',
+  floor: 'U'
+}
+[api/auth/login] student found: 2025H1030054H
+[api/auth/login] incoming cookies: <none>
+[api/auth/login] set session cookie; token: eyJhbGciOiJIUzI1...
+ POST /api/auth/login 200 in 457ms (compile: 4ms, proxy.ts: 3ms, render: 450ms)
+[middleware] session cookie present for path: /dashboard
+ GET /dashboard 200 in 45ms (compile: 5ms, proxy.ts: 3ms, render: 37ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDU0SCIsImlhdCI6MTc2NzQxNjQzMiwiZXhwIjoxNzY4MDIxMjMyfQ.CwjS5FFcCWq7rx1wI56RlrnEsLiwDGzpnKOFIvysxcc
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030054H
+[db-helpers] getStudent result for 2025H1030054H : {
+  roll_no: '2025H1030054H',
+  name: 'ABDULLAH ABDULVAHID HASMANI',
+  room_no: 'G 302',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030054H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030054H',
+  name: 'ABDULLAH ABDULVAHID HASMANI',
+  email: undefined
+}
+ GET /api/auth/me 200 in 44ms (compile: 3ms, proxy.ts: 5ms, render: 37ms)
+[middleware] session cookie present for path: /api/students/2025H1030054H
+[api/students] fetching student: 2025H1030054H requested by: 2025H1030054H
+[db-helpers] getStudent result for 2025H1030054H : {
+  roll_no: '2025H1030054H',
+  name: 'ABDULLAH ABDULVAHID HASMANI',
+  room_no: 'G 302',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030054H', room_no: 'G 302', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030054H',
+  name: 'ABDULLAH ABDULVAHID HASMANI',
+  email: null,
+  current_room: 'G 302',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030054H 200 in 87ms (compile: 39ms, proxy.ts: 8ms, render: 39ms)
+[middleware] session cookie present for path: /wings
+ GET /wings 200 in 39ms (compile: 5ms, proxy.ts: 7ms, render: 27ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDU0SCIsImlhdCI6MTc2NzQxNjQzMiwiZXhwIjoxNzY4MDIxMjMyfQ.CwjS5FFcCWq7rx1wI56RlrnEsLiwDGzpnKOFIvysxcc
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030054H
+[db-helpers] getStudent result for 2025H1030054H : {
+  roll_no: '2025H1030054H',
+  name: 'ABDULLAH ABDULVAHID HASMANI',
+  room_no: 'G 302',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030054H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030054H',
+  name: 'ABDULLAH ABDULVAHID HASMANI',
+  email: undefined
+}
+ GET /api/auth/me 200 in 77ms (compile: 4ms, proxy.ts: 3ms, render: 70ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDU0SCIsImlhdCI6MTc2NzQxNjQzMiwiZXhwIjoxNzY4MDIxMjMyfQ.CwjS5FFcCWq7rx1wI56RlrnEsLiwDGzpnKOFIvysxcc
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030054H
+[middleware] session cookie present for path: /api/wings
+[api/wings] GET - fetching wings for roll_no: 2025H1030054H
+[db-helpers] getWingsByStudent - roll_no: 2025H1030054H
+[db-helpers] getStudent result for 2025H1030054H : {
+  roll_no: '2025H1030054H',
+  name: 'ABDULLAH ABDULVAHID HASMANI',
+  room_no: 'G 302',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030054H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030054H',
+  name: 'ABDULLAH ABDULVAHID HASMANI',
+  email: undefined
+}
+ GET /api/auth/me 200 in 59ms (compile: 4ms, proxy.ts: 6ms, render: 48ms)
+[db-helpers] getWingsByStudent found wingIds: []
+[api/wings] GET - raw wings data: []
+[api/wings] GET - mapped wings: []
+ GET /api/wings 200 in 66ms (compile: 4ms, proxy.ts: 4ms, render: 59ms)
+[middleware] session cookie present for path: /api/wings
+[api/wings] GET - fetching wings for roll_no: 2025H1030054H
+[db-helpers] getWingsByStudent - roll_no: 2025H1030054H
+[db-helpers] getWingsByStudent found wingIds: []
+[api/wings] GET - raw wings data: []
+[api/wings] GET - mapped wings: []
+ GET /api/wings 200 in 45ms (compile: 3ms, proxy.ts: 3ms, render: 39ms)
+[middleware] session cookie present for path: /api/wings/join
+ POST /api/wings/join 400 in 149ms (compile: 4ms, proxy.ts: 6ms, render: 139ms)
+[middleware] session cookie present for path: /dashboard
+ GET /dashboard 200 in 29ms (compile: 7ms, proxy.ts: 3ms, render: 19ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDU0SCIsImlhdCI6MTc2NzQxNjQzMiwiZXhwIjoxNzY4MDIxMjMyfQ.CwjS5FFcCWq7rx1wI56RlrnEsLiwDGzpnKOFIvysxcc
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030054H
+[db-helpers] getStudent result for 2025H1030054H : {
+  roll_no: '2025H1030054H',
+  name: 'ABDULLAH ABDULVAHID HASMANI',
+  room_no: 'G 302',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030054H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030054H',
+  name: 'ABDULLAH ABDULVAHID HASMANI',
+  email: undefined
+}
+ GET /api/auth/me 200 in 59ms (compile: 4ms, proxy.ts: 3ms, render: 53ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDU0SCIsImlhdCI6MTc2NzQxNjQzMiwiZXhwIjoxNzY4MDIxMjMyfQ.CwjS5FFcCWq7rx1wI56RlrnEsLiwDGzpnKOFIvysxcc
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030054H
+[middleware] session cookie present for path: /api/students/2025H1030054H
+[api/students] fetching student: 2025H1030054H requested by: 2025H1030054H
+[db-helpers] getStudent result for 2025H1030054H : {
+  roll_no: '2025H1030054H',
+  name: 'ABDULLAH ABDULVAHID HASMANI',
+  room_no: 'G 302',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030054H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030054H',
+  name: 'ABDULLAH ABDULVAHID HASMANI',
+  email: undefined
+}
+ GET /api/auth/me 200 in 85ms (compile: 5ms, proxy.ts: 3ms, render: 77ms)
+[db-helpers] getStudent result for 2025H1030054H : {
+  roll_no: '2025H1030054H',
+  name: 'ABDULLAH ABDULVAHID HASMANI',
+  room_no: 'G 302',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030054H', room_no: 'G 302', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030054H',
+  name: 'ABDULLAH ABDULVAHID HASMANI',
+  email: null,
+  current_room: 'G 302',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030054H 200 in 134ms (compile: 45ms, proxy.ts: 6ms, render: 83ms)
+[middleware] session cookie present for path: /api/students/2025H1030054H
+[api/students] fetching student: 2025H1030054H requested by: 2025H1030054H
+[db-helpers] getStudent result for 2025H1030054H : {
+  roll_no: '2025H1030054H',
+  name: 'ABDULLAH ABDULVAHID HASMANI',
+  room_no: 'G 302',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030054H', room_no: 'G 302', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030054H',
+  name: 'ABDULLAH ABDULVAHID HASMANI',
+  email: null,
+  current_room: 'G 302',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030054H 200 in 51ms (compile: 9ms, proxy.ts: 4ms, render: 38ms)
+ POST /api/auth/logout 200 in 7ms (compile: 2ms, proxy.ts: 2ms, render: 3ms)
+ GET /login 200 in 25ms (compile: 3ms, proxy.ts: 2ms, render: 20ms)
+ GET /login 200 in 40ms (compile: 3ms, proxy.ts: 2ms, render: 35ms)
+[api/auth/login] login attempt for roll_no: 2025H1030043H
+[api/auth/login] checking if student exists: 2025H1030043H
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/auth/login] student found: 2025H1030043H
+[api/auth/login] incoming cookies: <none>
+[api/auth/login] set session cookie; token: eyJhbGciOiJIUzI1...
+ POST /api/auth/login 200 in 1078ms (compile: 3ms, proxy.ts: 4ms, render: 1071ms)
+[middleware] session cookie present for path: /dashboard
+ GET /dashboard 200 in 45ms (compile: 3ms, proxy.ts: 3ms, render: 39ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDQzSCIsImlhdCI6MTc2NzQxNjYyOCwiZXhwIjoxNzY4MDIxNDI4fQ.TqAmNvROnk9Eez9FOk4DrxSj2RExNjg2EEx8Q-rusiI
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030043H
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030043H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: undefined
+}
+ GET /api/auth/me 200 in 56ms (compile: 2ms, proxy.ts: 3ms, render: 51ms)
+[middleware] session cookie present for path: /api/students/2025H1030043H
+[api/students] fetching student: 2025H1030043H requested by: 2025H1030043H
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030043H', room_no: 'G 343', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: null,
+  current_room: 'G 343',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030043H 200 in 203ms (compile: 32ms, proxy.ts: 6ms, render: 165ms)
+[middleware] session cookie present for path: /preferences
+ GET /preferences 200 in 35ms (compile: 5ms, proxy.ts: 4ms, render: 26ms)
+[middleware] session cookie present for path: /api/preferences
+[api/preferences] GET - fetching preference for roll_no: 2025H1030043H
+[api/preferences] GET - preference data: {
+  id: 'e3830f26-19d1-495b-aa89-20a277a35fa4',
+  roll_no: '2025H1030043H',
+  preferred_floor: 'B',
+  created_at: '2026-01-03T04:47:24.67785',
+  updated_at: '2026-01-03T04:47:24.67785'
+}
+[api/preferences] GET - returning: { preferred_floor: 'B' }
+ GET /api/preferences 200 in 128ms (compile: 6ms, proxy.ts: 3ms, render: 119ms)
+[middleware] session cookie present for path: /api/preferences
+[api/preferences] GET - fetching preference for roll_no: 2025H1030043H
+[api/preferences] GET - preference data: {
+  id: 'e3830f26-19d1-495b-aa89-20a277a35fa4',
+  roll_no: '2025H1030043H',
+  preferred_floor: 'B',
+  created_at: '2026-01-03T04:47:24.67785',
+  updated_at: '2026-01-03T04:47:24.67785'
+}
+[api/preferences] GET - returning: { preferred_floor: 'B' }
+ GET /api/preferences 200 in 79ms (compile: 2ms, proxy.ts: 2ms, render: 74ms)
+✓ Compiled in 137ms
+✓ Compiled in 81ms
+[middleware] session cookie present for path: /preferences
+ GET /preferences 200 in 229ms (compile: 58ms, proxy.ts: 2ms, render: 169ms)
+[middleware] session cookie present for path: /api/preferences
+[api/preferences] GET - fetching preference for roll_no: 2025H1030043H
+[api/preferences] GET - preference data: {
+  id: 'e3830f26-19d1-495b-aa89-20a277a35fa4',
+  roll_no: '2025H1030043H',
+  preferred_floor: 'B',
+  created_at: '2026-01-03T04:47:24.67785',
+  updated_at: '2026-01-03T04:47:24.67785'
+}
+[api/preferences] GET - returning: { preferred_floor: 'B' }
+ GET /api/preferences 200 in 405ms (compile: 1939µs, proxy.ts: 3ms, render: 400ms)
+[middleware] session cookie present for path: /dashboard
+ GET /dashboard 200 in 88ms (compile: 53ms, proxy.ts: 5ms, render: 31ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDQzSCIsImlhdCI6MTc2NzQxNjYyOCwiZXhwIjoxNzY4MDIxNDI4fQ.TqAmNvROnk9Eez9FOk4DrxSj2RExNjg2EEx8Q-rusiI
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030043H
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030043H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: undefined
+}
+ GET /api/auth/me 200 in 174ms (compile: 21ms, proxy.ts: 9ms, render: 144ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDQzSCIsImlhdCI6MTc2NzQxNjYyOCwiZXhwIjoxNzY4MDIxNDI4fQ.TqAmNvROnk9Eez9FOk4DrxSj2RExNjg2EEx8Q-rusiI
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030043H
+[middleware] session cookie present for path: /api/students/2025H1030043H
+[api/students] fetching student: 2025H1030043H requested by: 2025H1030043H
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030043H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: undefined
+}
+ GET /api/auth/me 200 in 66ms (compile: 3ms, proxy.ts: 4ms, render: 59ms)
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030043H', room_no: 'G 343', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: null,
+  current_room: 'G 343',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030043H 200 in 295ms (compile: 24ms, proxy.ts: 3ms, render: 269ms)
+[middleware] session cookie present for path: /api/students/2025H1030043H
+[api/students] fetching student: 2025H1030043H requested by: 2025H1030043H
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030043H', room_no: 'G 343', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: null,
+  current_room: 'G 343',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030043H 200 in 61ms (compile: 4ms, proxy.ts: 3ms, render: 54ms)
+[middleware] session cookie present for path: /wings
+ GET /wings 200 in 115ms (compile: 79ms, proxy.ts: 4ms, render: 32ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDQzSCIsImlhdCI6MTc2NzQxNjYyOCwiZXhwIjoxNzY4MDIxNDI4fQ.TqAmNvROnk9Eez9FOk4DrxSj2RExNjg2EEx8Q-rusiI
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030043H
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030043H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: undefined
+}
+ GET /api/auth/me 200 in 78ms (compile: 4ms, proxy.ts: 3ms, render: 71ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDQzSCIsImlhdCI6MTc2NzQxNjYyOCwiZXhwIjoxNzY4MDIxNDI4fQ.TqAmNvROnk9Eez9FOk4DrxSj2RExNjg2EEx8Q-rusiI
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030043H
+[middleware] session cookie present for path: /api/wings
+[api/wings] GET - fetching wings for roll_no: 2025H1030043H
+[db-helpers] getWingsByStudent - roll_no: 2025H1030043H
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030043H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: undefined
+}
+ GET /api/auth/me 200 in 68ms (compile: 4ms, proxy.ts: 2ms, render: 62ms)
+[db-helpers] getWingsByStudent found wingIds: [ 'aa107b3f-094c-44c0-88d4-79bcce358f7e' ]
+[db-helpers] getWingsByStudent result: [
+  {
+    id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+    wing_name: 'PSS',
+    preferred_floor: 'B',
+    created_by: '2025H1030043H',
+    status: 'LOCKED',
+    created_at: '2026-01-03T04:47:36.110662+00:00',
+    wing_code: 1234
+  }
+]
+[api/wings] GET - raw wings data: [
+  {
+    id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+    wing_name: 'PSS',
+    preferred_floor: 'B',
+    created_by: '2025H1030043H',
+    status: 'LOCKED',
+    created_at: '2026-01-03T04:47:36.110662+00:00',
+    wing_code: 1234
+  }
+]
+[api/wings] GET - mapped wings: [
+  {
+    id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+    name: 'PSS',
+    creator_roll_no: '2025H1030043H',
+    preferred_floor: 'B',
+    wing_code: 1234,
+    status: 'LOCKED'
+  }
+]
+ GET /api/wings 200 in 148ms (compile: 3ms, proxy.ts: 3ms, render: 142ms)
+[middleware] session cookie present for path: /api/wings
+[api/wings] GET - fetching wings for roll_no: 2025H1030043H
+[db-helpers] getWingsByStudent - roll_no: 2025H1030043H
+[db-helpers] getWingsByStudent found wingIds: [ 'aa107b3f-094c-44c0-88d4-79bcce358f7e' ]
+[db-helpers] getWingsByStudent result: [
+  {
+    id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+    wing_name: 'PSS',
+    preferred_floor: 'B',
+    created_by: '2025H1030043H',
+    status: 'LOCKED',
+    created_at: '2026-01-03T04:47:36.110662+00:00',
+    wing_code: 1234
+  }
+]
+[api/wings] GET - raw wings data: [
+  {
+    id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+    wing_name: 'PSS',
+    preferred_floor: 'B',
+    created_by: '2025H1030043H',
+    status: 'LOCKED',
+    created_at: '2026-01-03T04:47:36.110662+00:00',
+    wing_code: 1234
+  }
+]
+[api/wings] GET - mapped wings: [
+  {
+    id: 'aa107b3f-094c-44c0-88d4-79bcce358f7e',
+    name: 'PSS',
+    creator_roll_no: '2025H1030043H',
+    preferred_floor: 'B',
+    wing_code: 1234,
+    status: 'LOCKED'
+  }
+]
+ GET /api/wings 200 in 148ms (compile: 3ms, proxy.ts: 4ms, render: 142ms)
+[middleware] session cookie present for path: /dashboard
+ GET /dashboard 200 in 67ms (compile: 3ms, proxy.ts: 3ms, render: 62ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDQzSCIsImlhdCI6MTc2NzQxNjYyOCwiZXhwIjoxNzY4MDIxNDI4fQ.TqAmNvROnk9Eez9FOk4DrxSj2RExNjg2EEx8Q-rusiI
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030043H
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030043H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: undefined
+}
+ GET /api/auth/me 200 in 90ms (compile: 2ms, proxy.ts: 2ms, render: 85ms)
+[api/auth/me] incoming cookie header: session=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xsX25vIjoiMjAyNUgxMDMwMDQzSCIsImlhdCI6MTc2NzQxNjYyOCwiZXhwIjoxNzY4MDIxNDI4fQ.TqAmNvROnk9Eez9FOk4DrxSj2RExNjg2EEx8Q-rusiI
+[api/auth/me] extracted token: eyJhbGciOiJIUzI1...
+[api/auth/me] token verified for roll_no: 2025H1030043H
+[middleware] session cookie present for path: /api/students/2025H1030043H
+[api/students] fetching student: 2025H1030043H requested by: 2025H1030043H
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/auth/me] fetched student: 2025H1030043H
+[api/auth/me] returning user data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: undefined
+}
+ GET /api/auth/me 200 in 78ms (compile: 5ms, proxy.ts: 3ms, render: 70ms)
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030043H', room_no: 'G 343', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: null,
+  current_room: 'G 343',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030043H 200 in 89ms (compile: 22ms, proxy.ts: 2ms, render: 65ms)
+[middleware] session cookie present for path: /api/students/2025H1030043H
+[api/students] fetching student: 2025H1030043H requested by: 2025H1030043H
+[db-helpers] getStudent result for 2025H1030043H : {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  room_no: 'G 343',
+  floor: 'U'
+}
+[api/students] student data from db: { roll_no: '2025H1030043H', room_no: 'G 343', floor: 'U' }
+[api/students] returning student data: {
+  roll_no: '2025H1030043H',
+  name: 'PATEL MIT RAJESHBHAI',
+  email: null,
+  current_room: 'G 343',
+  current_floor: 'U'
+}
+ GET /api/students/2025H1030043H 200 in 70ms (compile: 9ms, proxy.ts: 4ms, render: 57ms)

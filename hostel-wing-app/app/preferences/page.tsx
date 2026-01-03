@@ -108,6 +108,12 @@ export default function PreferencesPage() {
           </Link>
           <h1 className="text-3xl font-bold text-white">Floor Preferences</h1>
           <p className="text-slate-400 mt-2">Select your preferred hostel floor (Submit once)</p>
+
+          <div className="mt-4 bg-yellow-900 border border-yellow-700 rounded-lg p-3">
+            <p className="text-yellow-100 text-sm">
+              <strong>Important:</strong> Talk to your friends and form a wing first — only then set your floor preference. Once submitted, your preference cannot be changed.
+            </p>
+          </div>
         </div>
 
         {/* Main Card */}

@@ -9,6 +9,8 @@ interface Wing {
   name: string;
   creator_roll_no: string;
   preferred_floor: string;
+  wing_code?: number | null;
+  status?: string;
 }
 
 export default function WingsPage() {
@@ -18,13 +20,25 @@ export default function WingsPage() {
   const [error, setError] = useState<string | null>(null);
   const [tab, setTab] = useState<'view' | 'create' | 'join'>('view');
   const [wingName, setWingName] = useState('');
+  const [wingCode, setWingCode] = useState('');
   const [inviteToken, setInviteToken] = useState('');
+  const [currentRollNo, setCurrentRollNo] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
   const [success, setSuccess] = useState<string | null>(null);
   const [generatedToken, setGeneratedToken] = useState<string | null>(null);
 
   useEffect(() => {
     const fetchWings = async () => {
+      try {
+        const meRes = await fetch('/api/auth/me', { credentials: 'include' });
+        if (meRes.ok) {
+          const me = await meRes.json();
+          setCurrentRollNo(me.roll_no || null);
+        }
+      } catch (e) {
+        console.warn('Could not fetch current user');
+      }
+
       try {
         console.log('[wings] fetching wings from /api/wings');
         const res = await fetch('/api/wings', { credentials: 'include' });
@@ -67,11 +81,14 @@ export default function WingsPage() {
 
     try {
       console.log('[wings] creating wing with name:', wingName);
+      const payload: any = { name: wingName };
+      if (wingCode && wingCode.trim().length > 0) payload.wing_code = Number(wingCode);
+
       const res = await fetch('/api/wings', {
         method: 'POST',
         credentials: 'include',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name: wingName })
+        body: JSON.stringify(payload)
       });
 
       console.log('[wings] POST /api/wings response status:', res.status);
@@ -85,10 +102,12 @@ export default function WingsPage() {
 
       setSuccess('Wing created successfully!');
       setWingName('');
+      setWingCode('');
       
-      // Generate invite token for the new wing
-      console.log('[wings] generating invite token for wing:', data.wing_id);
-      await generateInvite(data.wing_id);
+      // If server returned a wing_code include it in UI
+      if (data.wing_code) {
+        setGeneratedToken(String(data.wing_code));
+      }
       
       // Refresh wings list
       console.log('[wings] refreshing wings list');
@@ -97,6 +116,10 @@ export default function WingsPage() {
         const wingsData = await wingsRes.json() || [];
         console.log('[wings] refreshed wings:', wingsData);
         setWings(wingsData);
+        try {
+          const meRes = await fetch('/api/auth/me', { credentials: 'include' });
+          if (meRes.ok) setCurrentRollNo((await meRes.json()).roll_no || null);
+        } catch {}
       }
     } catch (err) {
       setError('Error creating wing');
@@ -106,40 +129,27 @@ export default function WingsPage() {
     }
   };
 
-  const generateInvite = async (wingId: string) => {
+  const toggleJoin = async (wingId: string, newStatus: 'OPEN' | 'LOCKED') => {
     try {
-      console.log('[wings] generateInvite - requesting invite for wingId:', wingId);
-      const res = await fetch(`/api/wings/${wingId}/invites`, {
-        method: 'POST',
+      const res = await fetch(`/api/wings/${wingId}/status`, {
+        method: 'PATCH',
+        credentials: 'include',
         headers: { 'Content-Type': 'application/json' },
-        credentials: 'include'
+        body: JSON.stringify({ status: newStatus })
       });
-
-      console.log('[wings] generateInvite - response status:', res.status);
-      
-      // Check if response has content
-      const text = await res.text();
-      console.log('[wings] generateInvite - response text:', text);
-      
-      if (!text) {
-        console.error('[wings] generateInvite - empty response body');
-        setError('Failed to generate invite: empty response');
+      if (!res.ok) {
+        const err = await res.json().catch(() => ({}));
+        setError(err.error || 'Failed to update wing status');
         return;
       }
-      
-      const data = JSON.parse(text);
-      if (res.ok) {
-        console.log('[wings] generateInvite - token generated:', data.token);
-        setGeneratedToken(data.token);
-      } else {
-        console.error('[wings] generateInvite - error response:', data);
-        setError(data.error || 'Failed to generate invite');
-      }
-    } catch (err) {
-      console.error('[wings] generateInvite - error:', err);
-      setError('Error generating invite');
+      setWings(prev => prev.map(w => (w.id === wingId ? { ...w, status: newStatus } : w)));
+    } catch (e) {
+      console.error('toggleJoin error', e);
+      setError('Error updating wing status');
     }
   };
+
+  // Invites no longer used; wing_code is provided during creation instead.
 
   const handleJoinWing = async () => {
     if (!inviteToken.trim()) {
@@ -198,6 +208,11 @@ export default function WingsPage() {
             ← Back to Dashboard
           </Link>
           <h1 className="text-3xl font-bold text-white">Wing Management</h1>
+          <div className="mt-3 bg-slate-700 rounded-lg p-3 border-l-4 border-blue-500">
+            <p className="text-slate-200 text-sm">
+              Form a wing with friends before setting your floor preference. If you want to go solo (not join a wing), create a wing with your full roll number in ALL CAPS as the wing name and choose a unique 4-digit code. For admin help contact SAI KIRAN on the Gandhi Hostel WhatsApp group.
+            </p>
+          </div>
         </div>
 
         {/* Tabs */}
@@ -251,9 +266,21 @@ export default function WingsPage() {
                     <div className="flex justify-between items-start mb-4">
                       <div>
                         <h3 className="text-xl font-semibold text-white">{wing.name}</h3>
-                        <p className="text-slate-400 text-sm">
-                          Created by {wing.creator_roll_no === wing.creator_roll_no ? 'You' : wing.creator_roll_no}
-                        </p>
+                        {currentRollNo === wing.creator_roll_no ? (
+                          <p className="text-slate-400 text-sm">Created by You</p>
+                        ) : null}
+                        {wing.wing_code ? (
+                          <p className="text-slate-300 text-sm mt-1">Code: <span className="font-mono">{String(wing.wing_code).padStart(4, '0')}</span></p>
+                        ) : null}
+                        {currentRollNo === wing.creator_roll_no ? (
+                          <div className="mt-3">
+                            {wing.status === 'LOCKED' ? (
+                              <button onClick={() => toggleJoin(wing.id, 'OPEN')} className="px-3 py-1 bg-green-600 text-white rounded text-sm">Enable Joining</button>
+                            ) : (
+                              <button onClick={() => toggleJoin(wing.id, 'LOCKED')} className="px-3 py-1 bg-red-600 text-white rounded text-sm">Disable Joining</button>
+                            )}
+                          </div>
+                        ) : null}
                       </div>
                       <span className="px-3 py-1 bg-blue-900 text-blue-200 rounded text-sm">
                         {wing.preferred_floor === 'B' ? 'Basement' : 'Upper'}
@@ -290,6 +317,19 @@ export default function WingsPage() {
                   placeholder="e.g., Basement Crew, Upper Wing A"
                   className="w-full px-4 py-2 border border-slate-600 rounded-lg bg-slate-700 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
+              </div>
+
+              <div>
+                <label className="block text-white font-semibold mb-2">4-digit Wing Code (unique)</label>
+                <input
+                  type="text"
+                  value={wingCode}
+                  onChange={(e) => setWingCode(e.target.value)}
+                  placeholder="e.g., 1234"
+                  maxLength={4}
+                  className="w-full px-4 py-2 border border-slate-600 rounded-lg bg-slate-700 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                />
+                <p className="text-slate-400 text-sm mt-2">If you plan to go solo, enter your full roll number (ALL CAPS) as the wing name and pick a unique 4-digit code.</p>
               </div>
 
               <p className="text-slate-400 text-sm">

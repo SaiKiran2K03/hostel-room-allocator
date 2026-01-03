@@ -168,6 +168,11 @@ export default function Dashboard() {
             Your room and floor assignments are managed by the hostel administration.
           </p>
         </div>
+        <div className="mt-4 bg-yellow-900 border border-yellow-700 rounded-lg p-3">
+          <p className="text-yellow-100 text-sm">
+            <strong>Quick Tips:</strong> Form a wing with your friends before setting your floor preference. If you prefer to go solo, create a wing with your roll number (ALL CAPS) as the wing name and pick a unique 4-digit code. For help, contact SAI KIRAN on the Gandhi Hostel WhatsApp group.
+          </p>
+        </div>
       </div>
     </div>
   );

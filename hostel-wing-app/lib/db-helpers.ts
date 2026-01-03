@@ -132,11 +132,14 @@ export async function getWingsByStudent(roll_no: string) {
   return wings || [];
 }
 
-export async function createWing(name: string, creator_roll_no: string, preferred_floor: string) {
-  console.log('[db-helpers] createWing - name:', name, 'creator:', creator_roll_no, 'floor:', preferred_floor);
+export async function createWing(name: string, creator_roll_no: string, preferred_floor: string, wing_code?: number) {
+  console.log('[db-helpers] createWing - name:', name, 'creator:', creator_roll_no, 'floor:', preferred_floor, 'wing_code:', wing_code);
+  const insertObj: any = { wing_name: name, created_by: creator_roll_no, preferred_floor };
+  if (typeof wing_code === 'number') insertObj.wing_code = wing_code;
+
   const { data, error } = await supabase
     .from('wings')
-    .insert({ wing_name: name, created_by: creator_roll_no, preferred_floor })
+    .insert(insertObj)
     .select()
     .single();
   
@@ -156,6 +159,20 @@ export async function getWingMembers(wing_id: string) {
   
   if (error) throw error;
   return data?.map(m => m.roll_no) || [];
+}
+
+export async function getWingByCode(wing_code: number) {
+  const { data, error } = await supabase
+    .from('wings')
+    .select('*')
+    .eq('wing_code', wing_code)
+    .single();
+
+  if (error && error.code !== 'PGRST116') {
+    console.error('[db-helpers] getWingByCode error:', error);
+    throw error;
+  }
+  return data || null;
 }
 
 export async function addWingMember(wing_id: string, roll_no: string) {
@@ -260,5 +277,21 @@ export async function resetUserPassword(roll_no: string, password_hash: string) 
     .single();
   
   if (error) throw error;
+  return data;
+}
+
+// Update wing status (OPEN or LOCKED)
+export async function updateWingStatus(wing_id: string, status: 'OPEN' | 'LOCKED') {
+  const { data, error } = await supabase
+    .from('wings')
+    .update({ status })
+    .eq('id', wing_id)
+    .select()
+    .single();
+
+  if (error) {
+    console.error('[db-helpers] updateWingStatus error:', error);
+    throw error;
+  }
   return data;
 }
